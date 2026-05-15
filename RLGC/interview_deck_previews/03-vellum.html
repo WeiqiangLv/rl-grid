@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modernizing RLGC - Vellum Preview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=DM+Sans:wght@300;400;500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --c-bg: #2a3870;
+        --c-bg-alt: #343f80;
+        --c-fg: #E8D85C;
+        --c-fg-2: rgba(232, 216, 92, 0.62);
+        --c-fg-3: rgba(232, 216, 92, 0.32);
+        --c-emphasis: #F5E168;
+        --c-border: rgba(232, 216, 92, 0.20);
+        --f-display: "Cormorant Garamond", Georgia, serif;
+        --f-body: "DM Sans", system-ui, sans-serif;
+        --f-mono: "Courier Prime", "Courier New", monospace;
+      }
+
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: var(--c-bg);
+        color: var(--c-fg);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .slide {
+        width: 100vw;
+        height: 100vh;
+        position: relative;
+        padding: 6vh 6vw;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        overflow: hidden;
+      }
+
+      .cover-title {
+        display: flex;
+        flex-direction: column;
+        gap: 2.2vh;
+        margin-top: 6vh;
+      }
+
+      .kicker {
+        font-family: var(--f-mono);
+        font-size: 0.82vw;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--c-fg-2);
+      }
+
+      h1 {
+        font-family: var(--f-display);
+        font-size: clamp(5rem, 10vw, 10.7rem);
+        font-weight: 400;
+        font-style: italic;
+        line-height: 0.9;
+        letter-spacing: -0.01em;
+        max-width: 9ch;
+      }
+
+      h1 em {
+        font-style: normal;
+        color: var(--c-emphasis);
+      }
+
+      .annotation {
+        max-width: 720px;
+        font-family: var(--f-body);
+        font-size: 1.28vw;
+        line-height: 1.55;
+        color: var(--c-fg-2);
+      }
+
+      .cover-foot {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        border-top: 1px solid var(--c-border);
+        padding-top: 2.4vh;
+        font-family: var(--f-mono);
+        font-size: 0.82vw;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--c-fg-2);
+      }
+
+      .orb {
+        position: absolute;
+        right: -10vw;
+        bottom: -14vw;
+        width: 38vw;
+        height: 38vw;
+        border-radius: 50%;
+        border: 1px solid var(--c-border);
+      }
+
+      .orb::before,
+      .orb::after {
+        content: "";
+        position: absolute;
+        border-radius: 50%;
+        border: 1px solid var(--c-border);
+      }
+
+      .orb::before { inset: 5vw; }
+      .orb::after { inset: 11vw; border-style: dashed; }
+    </style>
+  </head>
+  <body>
+    <section class="slide">
+      <div class="orb"></div>
+      <div class="cover-title">
+        <div class="kicker">A power-grid RL migration note</div>
+        <h1>Modernizing <em>RLGC</em></h1>
+        <p class="annotation">How Gymnasium and Stable-Baselines3 PPO were applied to the original IEEE 39-bus load-shedding experiment while keeping the real InterPSS Java simulator in the loop.</p>
+      </div>
+      <footer class="cover-foot">
+        <span>Interview presentation</span>
+        <span>Gymnasium + PPO / May 2026</span>
+      </footer>
+    </section>
+  </body>
+</html>

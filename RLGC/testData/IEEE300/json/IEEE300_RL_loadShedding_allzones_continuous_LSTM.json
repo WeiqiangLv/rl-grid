@@ -1,0 +1,57 @@
+{
+	"version" : 2,
+	"environmentName": "IEEE300_FIDVR_LoadShedding_Continuous_Action",
+	"studyCaseFolder": "testData\\IEEE300",
+	
+	"observationStateTypes": ["voltageMag"],
+	
+	"observationScopeType": "Zone",
+			
+	"observationScopeAry": ["1"],
+	
+	"observationVoltThreshold":60000.0,
+	
+	"historyObservationSize": 1,
+	
+	"actionTypes": ["LoadShed"],
+	
+	"actionScopeType":"Zone",
+	
+	"actionScopeAry":["1","2","3"],
+	
+	"actionVoltThreshold": 0.0,
+	
+	"actionPowerMWThreshold": 51.0,
+	
+	"envStepTimeInSec": 0.1,
+	
+	"actionLevels":[0.0, -1.0],
+	
+    "unstableReward": -10000,
+    
+    "actionPenalty": 150.0,
+    
+    "invalidActionPenalty": 3.0,
+    
+    "preFaultActionPenalty":100,
+    
+    "observationWeight":30.0,
+    
+    "includeActionStatusInObservations": true,
+
+    "minVoltRecoveryLevel":0.90, 
+            
+    "maxVoltRecoveryTime":5.0,
+	
+    "faultBusCandidates": ["Bus23","Bus120","Bus219"],
+	
+    "faultStartTimeCandidates": [1.0],
+	
+    "faultDurationCandidates": [0.08],
+	
+    
+    "actionSpaceType":"continuous",
+
+    "actionValueRanges": [[-0.2, 0], [-0.2, 0], [-0.2, 0],[-0.2, 0], [-0.2, 0], [-0.2, 0],[-0.2, 0], [-0.2, 0], [-0.2, 0],[-0.2, 0],[-0.2, 0], [-0.2, 0], [-0.2, 0],[-0.2, 0], [-0.2, 0], [-0.2, 0],[-0.2, 0], [-0.2, 0], [-0.2, 0],[-0.2, 0],[-0.2, 0], [-0.2, 0], [-0.2, 0],[-0.2, 0], [-0.2, 0], [-0.2, 0],[-0.2, 0], [-0.2, 0], [-0.2, 0],[-0.2, 0],[-0.2, 0], [-0.2, 0], [-0.2, 0],[-0.2, 0], [-0.2, 0], [-0.2, 0],[-0.2, 0], [-0.2, 0], [-0.2, 0],[-0.2, 0],[-0.2, 0], [-0.2, 0],[-0.2, 0],[-0.2, 0], [-0.2, 0], [-0.2, 0]]
+	
+}

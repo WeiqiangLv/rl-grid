@@ -1,0 +1,8 @@
+gymnasium>=0.29,<1.1
+stable-baselines3>=2.3,<3
+torch>=2.0
+py4j>=0.10.9
+numpy>=1.21
+matplotlib>=3.5
+tensorboard>=2.10
+pyOpenSSL>=23
